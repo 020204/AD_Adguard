@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: Merged AdGuard Rules (me.txt + qy-Ads-Rule + Ads-Dns_Rule)
-! Total rules: 950
+! Total rules: 959
 ! Removed by exception: 6
-! Update time: 2026-12-05 16:36:25 (UTC+8)
+! Update time: 2026-12-06 01:35:49 (UTC+8)
 ! Homepage: https://github.com/你的用户名/你的仓库名
 ! Expires: 2 hours
 
@@ -137,6 +137,7 @@
 ||adxlog.vivo.com.cn^
 ||adxst.vivo.com.cn^
 ||adxstatic.vivo.com.cn^
+||aegis.qq.com^
 ||afd.baidu.com^
 ||affiliationjs.s3.amazonaws.com^
 ||afminer.com^
@@ -644,10 +645,12 @@
 ||pendo.io^
 ||peplle.cn^
 ||pgdt.gtimg.cn^
+||pgdt.gtimg.com^
 ||pgdt.ugdtimg.com^
 ||pglstatp-toutiao.com^
 ||pi.pardot.com^
 ||pic7.iqiyipic.com^
+||pingfore.qq.com^
 ||pinner-imgserver.byted.org^
 ||piwik.pro^
 ||pixel.facebook.com^
@@ -691,12 +694,14 @@
 ||redditmedia.com^
 ||remoteads.oss-cn-beijing.aliyuncs.com^
 ||report.nfa.qq.com^
+||report.tencentmusic.com^
 ||res1.hubcloud.com.cn^
 ||rmonitor.qq.com^
 ||rmpad.imtt.qq.com^
 ||rollbar.com^
 ||rpt-gdt.play.aiseet.atianqi.com^
 ||rpt.gdt.qq.com^
+||rqd.qq.com^
 ||rs.fullstory.com^
 ||rtlog3-applog-lq.fqnovel.com^
 ||rtlog5-applog-lq.fqnovel.com^
@@ -763,6 +768,7 @@
 ||ssp.1rtb.com^
 ||ssp.vivo.com.cn^
 ||st-widget.s3.amazonaws.com^
+||stat6.y.qq.com^
 ||static.66mobi.com^
 ||static.addtoany.com^
 ||static.criteo.net^
@@ -801,6 +807,7 @@
 ||tab.video.qq.com^
 ||tagmanager.google.com^
 ||tags.tiqcdn.com^
+||tajs.qq.com^
 ||tangram-config.gdt.qq.com^
 ||tap-dsp.iem.taptap.cn^
 ||tdid.m.qq.com^
@@ -845,6 +852,7 @@
 ||tx-cfg-u1.ubixioe.com^
 ||tx.a.kspkg.com^
 ||tyaqy.m.cn.miaozhen.com^
+||u6.y.qq.com^
 ||ubtlog.ctrip.com^
 ||ug.pangolin-dsp-toutiao.com^
 ||ugdtimg.com^
@@ -914,6 +922,7 @@
 ||win.gdt.qq.com^
 ||wkanx.com^
 ||wn.pos.baidu.com^
+||wnsop.twns.qq.com^
 ||wrapper-api.sp-prod.net^
 ||wtradv.market.xiaomi.com^
 ||wwads.cn^
