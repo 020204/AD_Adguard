@@ -2,7 +2,7 @@
 ! Title: Merged AdGuard Rules (me.txt + qy-Ads-Rule + Ads-Dns_Rule)
 ! Total rules: 608
 ! Removed by exception: 0
-! Update time: 2026-12-17 11:46:58 (UTC+8)
+! Update time: 2026-12-17 18:40:17 (UTC+8)
 ! Homepage: https://github.com/你的用户名/你的仓库名
 ! Expires: 2 hours
 
