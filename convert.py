@@ -11,7 +11,7 @@ from pathlib import Path
 import requests
 
 SOURCES = [
-    "https://ghfast.top/https://raw.githubusercontent.com/020204/AD_Adguard/main/me.txt",
+    "https://raw.githubusercontent.com/020204/AD_Adguard/main/me.txt",
     "https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt",
     "https://raw.githubusercontent.com/rssvcn/Ads-Root_Rule/main/Ads-Dns_Rule.txt",
 ]
