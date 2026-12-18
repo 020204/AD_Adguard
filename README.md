@@ -20,18 +20,18 @@ https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt
 
 clash
 ```
-https://ghfast.top/https://raw.githubusercontent.com/020204/AD_Adguard/main/clash.yaml
+https://raw.githubusercontent.com/020204/AD_Adguard/main/clash.yaml
 ```
 
 # mine规则订阅📃
 Adguard
 ```
-https://ghfast.top/https://raw.githubusercontent.com/020204/AD_Adguard/main/merged-ads-adguard.txt
+https://raw.githubusercontent.com/020204/AD_Adguard/main/merged-ads-adguard.txt
 ```
 
 clash
 ```
-https://ghfast.top/https://raw.githubusercontent.com/020204/AD_Adguard/main/merged-ads-clash-classical.yaml
+https://raw.githubusercontent.com/020204/AD_Adguard/main/merged-ads-clash-classical.yaml
 ```
 
 # AWAvenue规则订阅📃
