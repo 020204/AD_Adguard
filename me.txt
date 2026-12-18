@@ -5,13 +5,13 @@
 ! Last optimized: 2026-08-14
 !========================= 白名单=========================
 ! GitHub
-@@||github.com^important
-@@||github.io^important
-@@||githubusercontent.com^important
-@@||githubassets.com^important
-@@||anti-ad.net^important
-@@||acs.m.taobao.com^important
-@@||*.mt2.cn^important
+@@||github.com^$important
+@@||github.io^$important
+@@||githubusercontent.com^$important
+@@||githubassets.com^$important
+@@||anti-ad.net^$important
+@@||acs.m.taobao.com^$important
+@@||*.mt2.cn^$important
 @@||g.alicdn.com^$important
 @@||api-htp.beizi.biz^$important
 @@||api.xihan.website^$important
